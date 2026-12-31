@@ -1,99 +1,34 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=Hey+%F0%9F%91%8B%2C+I'm+Li+Yi;AI+Researcher+%7C+Builder+%7C+Explorer;Knowledge+is+Power+%F0%9F%92%AA" alt="Typing SVG" />
-</h1>
-
 <p align="center">
-  <a href="https://github.com/IanLiYi1996"><img src="https://img.shields.io/badge/Beijing-000?style=flat&logo=googlemaps&logoColor=white" alt="Location"/></a>
-  <a href="https://github.com/IanLiYi1996?tab=followers"><img src="https://img.shields.io/github/followers/IanLiYi1996?style=flat&logo=github&label=Followers" alt="Followers"/></a>
-  <a href="https://github.com/IanLiYi1996?tab=stars"><img src="https://img.shields.io/github/stars/IanLiYi1996?style=flat&logo=github&label=Stars&affiliations=OWNER" alt="Stars"/></a>
-  <a href="https://ianliyi1996.github.io/personal-research-journal/"><img src="https://img.shields.io/badge/Research_Journal-📓-blue?style=flat" alt="Research Journal"/></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="840" alt="Li Yi builds agents that research, trade and pay. Solutions Architect at AWS. LLM agents, RAG and financial AI."></picture>
 </p>
 
----
+I'm a Solutions Architect at AWS in Beijing. Before that I was a Senior Algorithm Engineer at Xueqiu (雪球), and I'm affiliated with [@lcclab-blcu](https://github.com/lcclab-blcu) at Beijing Language and Culture University. I mostly work in Python and TypeScript, on Amazon Bedrock and AWS CDK.
 
-## 🧠 About Me
-
-- 🏢 **Solutions Architect — Solution Builder** @ **Amazon Web Services (AWS)**
-- 🏢 Former **Senior Algorithm Engineer** @ **Xueqiu (雪球)**
-- 🔬 Focused on **NLP**, **LLM Agents**, **RAG**, and **Financial AI**
-- 🎓 Affiliated with **@lcclab-blcu** (Beijing Language and Culture University)
-- 📓 Writing at [**Research Journal**](https://ianliyi1996.github.io/personal-research-journal/)
-
-## ⚡ What I'm Working On
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 AI Agents & Tools
-- [**autonomous-dev-team**](https://github.com/IanLiYi1996/autonomous-dev-team) — GitLab issues → merged MRs, zero human intervention
-- [**research-skills**](https://github.com/IanLiYi1996/research-skills) — Reusable AI research skill plugins
-- [**slide-forge**](https://github.com/IanLiYi1996/slide-forge) — AI-powered presentation builder
-- [**post-anywhere**](https://github.com/IanLiYi1996/post-anywhere) — Auto-publish to social platforms
-
-</td>
-<td width="50%" valign="top">
-
-### 📈 Financial AI
-- [**Financial-Research-Agent**](https://github.com/IanLiYi1996/Financial-Research-Agent) — AI-driven financial research
-- [**FundQA-based-GraphRAG**](https://github.com/IanLiYi1996/aws-exercise-FundQA-based-GraphRAG) — Fund Q&A with graph-based RAG
-- [**east-money-skills**](https://github.com/IanLiYi1996/east-money-skills) — Financial data query skills for East Money
-- [**fund-data-daily-fetch**](https://github.com/IanLiYi1996/fund-data-daily-fetch) — Automated fund data pipeline
-
-</td>
-</tr>
-</table>
-
-## 🛠️ Tech Stack
+## Projects
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,typescript,aws,pytorch,docker,git,react,nextjs,swift&theme=dark&perline=9" alt="Tech Stack"/>
+<a href="https://github.com/IanLiYi1996/cap-selfhost"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cap-selfhost-dark.svg"><img src="assets/cap-selfhost-light.svg" width="400" alt="cap-selfhost: self-hosted screen recording on AWS"></picture></a>
+<a href="https://github.com/IanLiYi1996/research-skills"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/research-skills-dark.svg"><img src="assets/research-skills-light.svg" width="400" alt="research-skills: a Claude Code plugin for literature review, data analysis and paper writing"></picture></a>
+<a href="https://github.com/IanLiYi1996/us-stock-investment-team"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/us-stock-investment-team-dark.svg"><img src="assets/us-stock-investment-team-light.svg" width="400" alt="us-stock-investment-team: five agents that research US stocks, decide, trade and audit themselves"></picture></a>
+<a href="https://github.com/IanLiYi1996/agent-pay-demo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agent-pay-demo-dark.svg"><img src="assets/agent-pay-demo-light.svg" width="400" alt="agent-pay-demo: an agent that pays for gated content using AgentCore Payments and x402"></picture></a>
+<a href="https://github.com/IanLiYi1996/algoops-demo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/algoops-demo-dark.svg"><img src="assets/algoops-demo-light.svg" width="400" alt="algoops-demo: model selection where the agent runs the benchmark itself"></picture></a>
+<a href="https://github.com/IanLiYi1996/ai-research-harness"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ai-research-harness-dark.svg"><img src="assets/ai-research-harness-light.svg" width="400" alt="ai-research-harness: a starter kit for doing research with AI"></picture></a>
 </p>
 
-<details>
-<summary><b>More details</b></summary>
-<br>
+## Recent notes
 
-| Category | Technologies |
-|----------|-------------|
-| **Languages** | Python, TypeScript, JavaScript, Swift, Shell, HCL |
-| **AI / ML** | PyTorch, LangChain, LlamaIndex, GraphRAG, Claude API |
-| **Cloud** | AWS (Bedrock, EKS, SageMaker, CDK), Terraform |
-| **Frontend** | React, Next.js, Docsify |
-| **Data** | Jupyter, Pandas, Neo4j |
-| **DevOps** | Docker, GitHub Actions, GitLab CI |
+From my [research journal](https://ianliyi1996.github.io/personal-research-journal/), mostly in Chinese.
 
-</details>
+<!-- notes:start -->
+- [边跑边拦：小模型实时监控 agent，便宜很多，但误报也多（Catching Schemers in the Act 深读）](https://ianliyi1996.github.io/personal-research-journal/#/research-notes/2026-12-30-blog-online-scheming-monitors) · 2026-12-30
+- [模型能凭权重的舍入误差决定要不要藏拙（Persistent Sandbagging 深读）](https://ianliyi1996.github.io/personal-research-journal/#/research-notes/2026-12-29-blog-quantization-sandbagging) · 2026-12-29
+- [LLM agent 听同伴怎么劝，不看同伴怎么做（A fishy gamble 深读）](https://ianliyi1996.github.io/personal-research-journal/#/research-notes/2026-12-28-blog-fishy-gamble) · 2026-12-28
+- [深读：让 GPT-6.3 Astra 写一个不含神经网络的 ImageNet 分类器，准确率 66%，超过 AlexNet](https://ianliyi1996.github.io/personal-research-journal/#/research-notes/2026-12-27-blog-beating-neural-nets-with-code) · 2026-12-27
+- [深读：GPT-6.3 Astra 怎么给视频省 token——只靠 API 计费数字把压缩算法反推出来](https://ianliyi1996.github.io/personal-research-journal/#/research-notes/2026-12-26-blog-astra-video-compression) · 2026-12-26
+<!-- notes:end -->
 
-## 📊 GitHub Stats
-
-<!-- Generated by github-profile-summary-cards (self-hosted via Actions, stats branch) -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/IanLiYi1996/IanLiYi1996/stats/github_dark/0-profile-details.svg" alt="Profile Details" />
-</p>
-<p align="center">
-  <img height="170" src="https://raw.githubusercontent.com/IanLiYi1996/IanLiYi1996/stats/github_dark/1-repos-per-language.svg" alt="Repos per Language"/>
-  <img height="170" src="https://raw.githubusercontent.com/IanLiYi1996/IanLiYi1996/stats/github_dark/2-most-commit-language.svg" alt="Most Commit Language"/>
-</p>
-<p align="center">
-  <img height="170" src="https://raw.githubusercontent.com/IanLiYi1996/IanLiYi1996/stats/github_dark/3-stats.svg" alt="Stats"/>
-  <img height="170" src="https://raw.githubusercontent.com/IanLiYi1996/IanLiYi1996/stats/github_dark/4-productive-time.svg" alt="Productive Time"/>
-</p>
+## Activity
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=IanLiYi1996&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
-</p>
-
-## 🐍 Contribution Graph
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IanLiYi1996/IanLiYi1996/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IanLiYi1996/IanLiYi1996/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/IanLiYi1996/IanLiYi1996/output/github-snake-dark.svg" />
-</picture>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=IanLiYi1996&style=flat&color=58A6FF&label=Profile+Views" alt="Profile Views"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IanLiYi1996/IanLiYi1996/stats/github_dark/0-profile-details.svg"><img src="https://raw.githubusercontent.com/IanLiYi1996/IanLiYi1996/stats/github/0-profile-details.svg" alt="GitHub contribution activity for IanLiYi1996"></picture>
 </p>
