@@ -1,23 +1,39 @@
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="840" alt="Li Yi builds agents that research, trade and pay. Solutions Architect at AWS. LLM agents, RAG and financial AI."></picture>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="846" alt="Li Yi. Industry Solutions Architect at AWS, automotive and manufacturing. Before: financial services builder at AWS, NLP engineer at Xueqiu. Part-time PhD at BLCU."></picture>
 
-I'm a Solutions Architect at AWS in Beijing. Before that I was a Senior Algorithm Engineer at Xueqiu (雪球), and I'm affiliated with [@lcclab-blcu](https://github.com/lcclab-blcu) at Beijing Language and Culture University. I mostly work in Python and TypeScript, on Amazon Bedrock and AWS CDK.
+I build LLM agents for industries where a wrong answer is expensive, and I study how meaning is structured in Chinese text.
 
-## Projects
+At AWS I design AI systems for automotive and manufacturing customers. Before that I built agents for investment research, customer due diligence and insurance claims. I spent four years at Xueqiu (雪球), an investor community, training a finance language model and building its knowledge graph, search and content moderation.
 
-<p align="center">
-<a href="https://github.com/IanLiYi1996/cap-selfhost"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cap-selfhost-dark.svg"><img src="assets/cap-selfhost-light.svg" width="400" alt="cap-selfhost: self-hosted screen recording on AWS"></picture></a>
-<a href="https://github.com/IanLiYi1996/research-skills"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/research-skills-dark.svg"><img src="assets/research-skills-light.svg" width="400" alt="research-skills: a Claude Code plugin for literature review, data analysis and paper writing"></picture></a>
-<a href="https://github.com/IanLiYi1996/us-stock-investment-team"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/us-stock-investment-team-dark.svg"><img src="assets/us-stock-investment-team-light.svg" width="400" alt="us-stock-investment-team: five agents that research US stocks, decide, trade and audit themselves"></picture></a>
-<a href="https://github.com/IanLiYi1996/agent-pay-demo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agent-pay-demo-dark.svg"><img src="assets/agent-pay-demo-light.svg" width="400" alt="agent-pay-demo: an agent that pays for gated content using AgentCore Payments and x402"></picture></a>
-<a href="https://github.com/IanLiYi1996/algoops-demo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/algoops-demo-dark.svg"><img src="assets/algoops-demo-light.svg" width="400" alt="algoops-demo: model selection where the agent runs the benchmark itself"></picture></a>
-<a href="https://github.com/IanLiYi1996/ai-research-harness"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ai-research-harness-dark.svg"><img src="assets/ai-research-harness-light.svg" width="400" alt="ai-research-harness: a starter kit for doing research with AI"></picture></a>
-</p>
+I'm also a part-time PhD student at Beijing Language and Culture University ([@lcclab-blcu](https://github.com/lcclab-blcu)). My research is on semantic dependency parsing: teaching LLMs to do it, and using it to compress what they read.
 
-## Recent notes
+### `$ tree projects`
 
-From my [research journal](https://ianliyi1996.github.io/personal-research-journal/), mostly in Chinese.
+<pre>
+finance/
+|-- <a href="https://github.com/IanLiYi1996/us-stock-investment-team">us-stock-investment-team</a>   five agents that research US stocks, trade and audit
+|-- <a href="https://github.com/IanLiYi1996/agent-pay-demo">agent-pay-demo</a>             an agent that pays for content itself, over x402
+`-- <a href="https://github.com/IanLiYi1996/fund-data-daily-fetch">fund-data-daily-fetch</a>      daily fund, index and macro data into S3
+
+research/
+|-- <a href="https://github.com/IanLiYi1996/research-skills">research-skills</a>            Claude Code plugin: papers, data, experiments, LaTeX
+|-- <a href="https://github.com/IanLiYi1996/ai-research-harness">ai-research-harness</a>        starter kit for doing research with AI agents
+`-- <a href="https://github.com/IanLiYi1996/algoops-demo">algoops-demo</a>               an agent that benchmarks models before trusting claims
+
+tools/
+|-- <a href="https://github.com/IanLiYi1996/cap-selfhost">cap-selfhost</a>               Cap on AWS, plus asking a recording what was said
+`-- <a href="https://github.com/IanLiYi1996/slide-forge">slide-forge</a>                make slide decks by chatting with Claude
+</pre>
+
+### `$ cat papers`
+
+- [From Prompting to Reinforcement Learning: A Progressive Pathway for LLM-Based Chinese Semantic Dependency Parsing](https://doi.org/10.3724/2096-7004.di.2026.0416) · Data Intelligence, 2026 · first author
+- [SDP-Compress: Semantic Dependency Guided Context Compression for Large Language Models](https://doi.org/10.3724/2096-7004.di.2026.0417) · Data Intelligence, 2026 · first author
+- [A Structure-aware Approach Leveraging Semantic Relevance Graph for Annotation Alignment of Chinese Classics](https://doi.org/10.1145/3725733) · ACM TALLIP, 2025
+- [Construction of a General Lexical-Semantic Knowledge Graph](https://doi.org/10.1007/978-3-030-81197-6_39) · CLSW 2020 · first author
+
+### `$ tail notes`
+
+I read AI papers and write about them in Chinese in my [research journal](https://ianliyi1996.github.io/personal-research-journal/).
 
 <!-- notes:start -->
 - [边跑边拦：小模型实时监控 agent，便宜很多，但误报也多（Catching Schemers in the Act 深读）](https://ianliyi1996.github.io/personal-research-journal/#/research-notes/2026-12-30-blog-online-scheming-monitors) · 2026-12-30
@@ -26,9 +42,3 @@ From my [research journal](https://ianliyi1996.github.io/personal-research-journ
 - [深读：让 GPT-6.3 Astra 写一个不含神经网络的 ImageNet 分类器，准确率 66%，超过 AlexNet](https://ianliyi1996.github.io/personal-research-journal/#/research-notes/2026-12-27-blog-beating-neural-nets-with-code) · 2026-12-27
 - [深读：GPT-6.3 Astra 怎么给视频省 token——只靠 API 计费数字把压缩算法反推出来](https://ianliyi1996.github.io/personal-research-journal/#/research-notes/2026-12-26-blog-astra-video-compression) · 2026-12-26
 <!-- notes:end -->
-
-## Activity
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IanLiYi1996/IanLiYi1996/stats/github_dark/0-profile-details.svg"><img src="https://raw.githubusercontent.com/IanLiYi1996/IanLiYi1996/stats/github/0-profile-details.svg" alt="GitHub contribution activity for IanLiYi1996"></picture>
-</p>
